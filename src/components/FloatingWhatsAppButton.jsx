@@ -1,9 +1,8 @@
 import React from 'react';
 
 const FloatingWhatsAppButton = () => {
-  const whatsappNumber = '923061380308';
-  const prefilledMessage = encodeURIComponent("Hi, I'd like to know more about your courses.");
-  const chatUrl = `https://wa.me/${whatsappNumber}?text=${prefilledMessage}`;
+  const whatsappNumber = '923365116800';
+  const chatUrl = `https://wa.me/${whatsappNumber}`;
 
   return (
     <a

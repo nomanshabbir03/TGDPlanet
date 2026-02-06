@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Target, Eye, Users, Award, BookOpen, Globe } from 'lucide-react'
+import { Target, Eye, Users, Award, BookOpen, Globe, Zap } from 'lucide-react'
 import LazyImage from '../components/LazyImage'
 import InstructorHero1 from '../assets/images/instructor-hero-3.png'
 import InstructorHero2 from '../assets/images/instructor-hero-2.jpg'
@@ -7,24 +7,24 @@ import InstructorHero2 from '../assets/images/instructor-hero-2.jpg'
 const About = () => {
   const values = [
     {
-      icon: BookOpen,
-      title: 'Excellence in Education',
-      description: 'We maintain the highest standards in curriculum design and delivery, ensuring our students receive world-class education.'
-    },
-    {
-      icon: Users,
-      title: 'Student-Centered Approach',
-      description: 'Every decision we make is focused on student success, providing personalized learning experiences and support.'
-    },
-    {
-      icon: Globe,
-      title: 'Global Perspective',
-      description: 'Our programs prepare students for the global marketplace with internationally recognized skills and certifications.'
+      icon: Zap,
+      title: 'Empowerment',
+      description: 'We equip every individual and organization with tools and confidence to succeed in a digital world.'
     },
     {
       icon: Award,
-      title: 'Industry Relevance',
-      description: 'We work closely with industry leaders to ensure our curriculum reflects current market demands and trends.'
+      title: 'Excellence',
+      description: 'We deliver practical, high-quality skills, systems, and training that drive real results.'
+    },
+    {
+      icon: Users,
+      title: 'Inclusivity',
+      description: 'We believe growth should be accessible to everyone, everywhere - no matter what the background or location.'
+    },
+    {
+      icon: Target,
+      title: 'Innovation',
+      description: 'We stay ahead of global trends, embracing digital transformation to help you lead tomorrow.'
     }
   ]
 
@@ -57,7 +57,7 @@ const About = () => {
             transition={{ duration: 0.6 }}
           >
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              About TGD Planet
+              About TGD
             </h1>
             <p className="text-xl opacity-90 max-w-3xl mx-auto">
               Empowering the next generation with cutting-edge skills and knowledge 
@@ -83,10 +83,7 @@ const About = () => {
                 <h2 className="text-3xl font-bold text-gray-800">Our Mission</h2>
               </div>
               <p className="text-lg text-gray-600 leading-relaxed">
-                To provide accessible, high-quality education that equips students with the 
-                practical skills and knowledge needed to thrive in today's rapidly evolving 
-                digital landscape. We believe in learning by doing and preparing students 
-                for real-world challenges.
+                To empower individuals, professionals, and organizations worldwide with practical digital skills, effective systems, and real expertise — so everyone can thrive and succeed in the global economy.
               </p>
             </motion.div>
 
@@ -102,10 +99,7 @@ const About = () => {
                 <h2 className="text-3xl font-bold text-gray-800">Our Vision</h2>
               </div>
               <p className="text-lg text-gray-600 leading-relaxed">
-                To be the leading educational institution that bridges the gap between 
-                traditional education and industry requirements, creating a generation 
-                of skilled professionals who drive innovation and progress in their 
-                respective fields.
+                To world where every person and organization is fully equipped to transform, grow, and lead confidently in the digital age.
               </p>
             </motion.div>
           </div>
@@ -126,7 +120,7 @@ const About = () => {
               Our Values
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              The principles that guide everything we do at TGD Planet
+              At TGD, we are guided by Empowerment, Excellence, Inclusivity, Innovation, and Integrity - driving every course, training, and consultation to help you truly Transform. Grow. Digitalize.
             </p>
           </motion.div>
 
@@ -177,21 +171,15 @@ const About = () => {
               viewport={{ once: true }}
             >
               <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                Founded in 2020, TGD Planet emerged from a simple yet powerful 
-                observation: the gap between traditional education and the rapidly evolving 
-                demands of the modern workplace was growing wider every day.
+                TGD Planet was born from a simple belief: in today's fast-changing digital world, everyone deserves the chance to succeed - no matter where they start.
+
+We saw talented people and organizations held back by outdated skills, complicated systems, and limited access to real-world expertise. So, we created a global platform to change that.
+
               </p>
               <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                Our founders, a group of industry veterans and education experts, recognized 
-                that students needed more than theoretical knowledge—they needed practical, 
-                hands-on experience with the tools and technologies that drive today's economy.
-              </p>
-              <p className="text-lg text-gray-600 leading-relaxed">
-                Today, we've grown from a small startup to a comprehensive educational 
-                institution, having trained over 2,000 students across various disciplines. 
-                Our success is measured not just in numbers, but in the career transformations 
-                and success stories of our graduates who are now leading innovation in 
-                companies worldwide.
+                Through practical courses, expert training, personalized 1-on-1 coaching, and powerful group consulting, we help individuals transform their careers, teams grow stronger, and businesses thrive in the global economy.
+                Our mission is clear: empower you to Transform, Grow, and Digitalize - confidently and successfully.
+
               </p>
             </motion.div>
           </div>
@@ -209,11 +197,11 @@ const About = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
-              Leadership Team
+              Our Leadership Team
             </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Meet the experienced professionals who guide our mission
-            </p>
+            {/* <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Our Leadership team 
+            </p> */}
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -265,18 +253,18 @@ const About = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Ready to Join Our Community?
+              Your Growth Starts Here - Join Today
             </h2>
             <p className="text-xl mb-8 opacity-90">
-              Become part of a learning community that's shaping the future
+              Connect with thousands who are already leveling up their skills and careers in the digital economy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               {/* Both buttons use btn-primary */}
               <a href="/courses" className="btn-primary">
-                Explore Courses
+                Discover Your Next Skill
               </a>
               <a href="/contact" className="btn-primary">
-                Get in Touch
+                Request a Demo
               </a>
             </div>
           </motion.div>

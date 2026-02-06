@@ -119,8 +119,7 @@ const Courses = () => {
               Our Courses
             </h1>
             <p className="text-xl opacity-90 max-w-2xl mx-auto">
-              Discover a wide range of courses designed to help you master new skills 
-              and advance your career in the digital age.
+              Practical digital skills, leadership, and systems to help you succeed in today's global world.
             </p>
           </motion.div>
         </div>
@@ -309,7 +308,7 @@ const Courses = () => {
               Book your consultation session with us.
             </h2>
             <p className="text-lg text-gray-600 mb-8">
-              If you are confused about which course to take, or if you need help with your training, book a consultation session with us.
+              Whether you're seeking 1-on-1 coaching for your career breakthrough,<br /> group consulting for your team, structured courses, or high-impact corporate training,<br /> our experts at TGD are ready to help you Transform, Courses Page, and everywhere Grow,<br /> and Digitalize with confidence.
             </p>
             <motion.a
               href="/contact"

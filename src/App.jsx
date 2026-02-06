@@ -172,11 +172,11 @@ function AppContent({ onAppReady }) {
                   </ProtectedRoute>
                 }
               />
-              <Route path="/blog" element={<Blog />} />
-              <Route path="/blog/:id" element={<BlogDetail />} />
-              <Route path="/gallery" element={<Gallery />} />
+              {/* <Route path="/blog" element={<Blog />} /> */}
+              {/* <Route path="/blog/:id" element={<BlogDetail />} /> */}
+              {/* <Route path="/gallery" element={<Gallery />} /> */}
               <Route path="/about" element={<About />} />
-              <Route path="/digital-services" element={<DigitalServices />} />
+              {/* <Route path="/digital-services" element={<DigitalServices />} /> */}
               <Route path="/contact" element={<Contact />} />
               <Route path="/login" element={<Login />} />
               <Route path="/register" element={<Signup />} />

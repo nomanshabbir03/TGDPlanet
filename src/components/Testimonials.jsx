@@ -11,7 +11,7 @@ const Testimonials = () => {
       year: "2024",
       rating: 5,
       image: "https://i.pravatar.cc/150?img=1",
-      quote: "The AI course at TGD Planet completely transformed my understanding of machine learning. The instructors are incredibly knowledgeable and the hands-on projects prepared me for real-world applications."
+      quote: "The AI course at TGD completely transformed my understanding of machine learning. The instructors are incredibly knowledgeable and the hands-on projects prepared me for real-world applications."
     },
     {
       id: 2,
@@ -86,10 +86,10 @@ const Testimonials = () => {
           viewport={{ once: true }}
         >
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            What Our Students Say
+            Success Stories from Our Community
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Hear from our successful graduates who transformed their careers with TGD Planet Academy
+            Discover how thousands of professionals have transformed their careers through practical skills, real-world experties, and global-ready knowledge at TGD.
           </p>
         </motion.div>
 

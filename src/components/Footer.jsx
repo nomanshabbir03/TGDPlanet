@@ -31,11 +31,10 @@ const Footer = () => {
           >
             <div className="flex items-center space-x-2 mb-4">
               <GraduationCap className="h-8 w-8 text-primary-accent" />
-              <span className="text-xl font-heading font-bold">TGD Planet</span>
+              <span className="text-xl font-heading font-bold">TGD</span>
             </div>
             <p className="text-primary-secondary mb-4 font-body">
-              Empowering the next generation with cutting-edge skills and knowledge 
-              for a successful future in the digital world.
+              TGD is a global capability-building platform that empowers individuals, professionals, and organizations with the skills.
             </p>
             <div className="flex space-x-4">
               <a 
@@ -125,11 +124,11 @@ const Footer = () => {
             transition={{ duration: 0.5, delay: 0.3 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-lg font-heading font-semibold mb-4">Contact Info</h3>
+            <h3 className="text-lg font-heading font-semibold mb-4">Contact</h3>
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <MapPin size={16} className="text-primary-accent" />
-                <span className="text-primary-secondary font-body">45 A, E11 Islamabad Pakistan</span>
+                <span className="text-primary-secondary font-body">Office No. 301, Capital Technology Park, Park Road, Near COMSATS, Islamabad – 45550, Pakistan</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone size={16} className="text-primary-accent" />
@@ -141,7 +140,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail size={16} className="text-primary-accent" />
-                <span className="text-primary-secondary font-body">tgdplanet@gmail.com</span>
+                <span className="text-primary-secondary font-body">info@tgdplanet.com</span>
               </div>
             </div>
           </motion.div>
@@ -156,7 +155,7 @@ const Footer = () => {
           viewport={{ once: true }}
         >
           <p className="text-primary-secondary font-body">
-            © {currentYear} TGD Planet. All rights reserved
+            © 2025 TGD Planet. All rights reserved.
           </p>
         </motion.div>
       </div>

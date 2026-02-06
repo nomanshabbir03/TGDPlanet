@@ -106,10 +106,10 @@ const Home = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-              Welcome to TGD Planet
+              Welcome to TGD
             </h2>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              We provide world-class education and training prepared by industry experts
+              TGD is a global capability-building platform that empowers individuals, professionals, and organizations with the skills, systems, and digital expertise necessary to succeed in a competitive global economy.
             </p>
             <Link to="/courses" className="btn-primary">
               Join Now
@@ -177,9 +177,8 @@ const Home = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
-              Our Impact
+              Why Choose Us?
             </h2>
-            <p className="text-lg text-gray-600">Numbers that speak for our commitment</p>
           </motion.div>
 
           <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
@@ -224,9 +223,8 @@ const Home = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
-              Featured Courses
+              Explore Our Programs
             </h2>
-            <p className="text-lg text-gray-600">Discover our most popular courses</p>
           </motion.div>
 
           {featuredError ? (
@@ -275,17 +273,17 @@ const Home = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Ready to Start Your Learning Journey?
+              Your Transformation Begins Now!
             </h2>
             <p className="text-xl mb-8 opacity-90">
-              Join thousands of students who have transformed their careers
+            Join Thousands Who've Transformed Their Careers
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/courses" className="btn-primary">
-                Browse Courses
+                Discover Your Next Skill
               </Link>
               <Link to="/contact" className="btn-primary">
-                Get in Touch
+                Request a Demo
               </Link>
             </div>
           </motion.div>

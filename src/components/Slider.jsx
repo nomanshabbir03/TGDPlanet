@@ -15,8 +15,8 @@ const Slider = () => {
     {
       id: 1,
       title: "Building Tomorrow's Leaders",
-      // subtitle: "Welcome to TGD Planet Academy",
-      description: "Founded with a passion for empowering youth, CEO Sheikh Ishtiaq established TGD Planet to provide world-class digital education accessible to everyone. We believe every student deserves the tools and knowledge to succeed in our rapidly evolving digital world.",
+      // subtitle: "Welcome to TGD Academy",
+      description: "Founded with a passion for empowering youth, CEO Sheikh Ishtiaq established TGD to provide world-class digital education accessible to everyone. We believe every student deserves the tools and knowledge to succeed in our rapidly evolving digital world.",
       backgroundImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1920&h=1080&fit=crop",
       instructorImage: InstructorHero1,
       instructorName: "Sheikh Ishtiaq",

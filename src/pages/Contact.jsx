@@ -14,6 +14,7 @@ const Contact = () => {
   const [isSubmitted, setIsSubmitted] = useState(false)
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState(null)
+  const [expandedFaq, setExpandedFaq] = useState(null)
   const { showToast } = useToast()
 
   const handleChange = (e) => {
@@ -54,11 +55,15 @@ const Contact = () => {
     }
   }
 
+  const toggleFaq = (index) => {
+    setExpandedFaq(expandedFaq === index ? null : index)
+  }
+
   const contactInfo = [
     {
       icon: MapPin,
       title: 'Address',
-      details: '45 A, E11 Islamabad Pakistan'
+      details: 'Office No. 301, Capital Technology Park, Park Road, Near COMSATS, Islamabad – 45550, Pakistan'
     },
     {
       icon: Phone,
@@ -68,7 +73,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      details: 'tgdplanet@gmail.com'
+      details: 'info@tgdplanet.com'
     }
   ]
 
@@ -243,8 +248,7 @@ const Contact = () => {
                     Get in Touch
                   </h2>
                   <p className="text-lg text-gray-600 leading-relaxed">
-                    We're here to help and answer any question you might have. 
-                    We look forward to hearing from you!
+                    Have questions about 1-on-1 coaching, our courses, training, group consulting, or corporate solutions? Our team is ready to guide you.
                   </p>
                 </div>
 
@@ -273,24 +277,7 @@ const Contact = () => {
                   ))}
                 </div>
 
-                {/* Office Hours */}
-                <motion.div
-                  className="bg-primary-50 p-6 rounded-xl"
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: 0.4 }}
-                  viewport={{ once: true }}
-                >
-                  <h3 className="font-semibold text-gray-800 mb-3">
-                    Office Hours
-                  </h3>
-                  <div className="space-y-2 text-gray-600">
-                    <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
-                    <p>Saturday: 10:00 AM - 4:00 PM</p>
-                    <p>Sunday: Closed</p>
-                  </div>
-                </motion.div>
-              </div>
+                </div>
             </motion.div>
           </div>
         </div>
@@ -318,36 +305,93 @@ const Contact = () => {
             <div className="space-y-6">
               {[
                 {
-                  question: "How do I enroll in a course?",
-                  answer: "You can browse our courses and enroll directly online. Simply select your desired course, complete the registration form, and make payment to secure your spot."
+                  question: "What is TGD?",
+                  answer: "TGD is a global capability-building platform that empowers individuals, professionals, and organizations with practical digital skills, effective systems, and real-world expertise - so everyone can succeed and thrive in today's competitive global economy."
                 },
                 {
-                  question: "Do you offer financial aid or scholarships?",
-                  answer: "Yes, we offer various financial aid options and scholarships for eligible students. Contact our admissions team for more information about available programs."
+                  question: "Who can benefit from your courses and trainings?",
+                  answer: "Individuals who want to build new skills and advance their careers. Professionals looking to stay ahead in digital transformation and leadership. Organizations and teams aim to improve performance and adapt to the global digital economy. \n\nNo matter your starting point, we have practical solutions to help you Transform, Grow and Digitalize."
                 },
                 {
-                  question: "What is the class schedule like?",
-                  answer: "Our courses offer flexible scheduling with both full-time and part-time options. Most courses include live sessions, recorded lectures, and hands-on projects."
+                  question: "What types of learning options do you offer?",
+                  answer: "Self-paced online courses.\nLive and on-demand training.\nPersonalized 1-on-1 coaching (including sessions with our CEO).\nGroup consulting and corporate training programs."
                 },
                 {
-                  question: "Do you provide job placement assistance?",
-                  answer: "Absolutely! We have a dedicated career services team that helps students with resume building, interview preparation, and job placement assistance."
+                  question: "How do I know if your programs are right for me?",
+                  answer: "Most of our courses and training courses are designed for practical, real-world applications - no prior advanced experience is required for entry-level or intermediate programs. For more specialized or executive paths, we recommend booking a consultation so we can guide you to the best fit."
+                },
+                {
+                  question: "Can organizations book training for their teams?",
+                  answer: "Yes, absolutely. We offer customized corporate solutions, group consulting, and bulk training programs tailored to your company's goals. Contact our team to discuss your needs and request a demo."
+                },
+                {
+                  question: "How can I get personalized guidance?",
+                  answer: "You can book 1-on-1 coaching sessions directly with our experts, including exclusive sessions with CEO Sheikh Ishtiaq. Simply reach out via our Contact page or select the coaching option during registration."
+                },
+                {
+                  question: "Are certificates provided upon completion?",
+                  answer: "Yes. Upon successful completion of most courses and training, you receive a digital certificate from TGD - a recognized credential to showcase your new skills and growth."
+                },
+                {
+                  question: "How do I get started?",
+                  answer: "It's simple:\n\nExplore our courses and programs.\nChoose the option that matches your goals.\nSign up and begin your transformation journey today."
+                },
+                {
+                  question: "What payment methods do you accept?",
+                  answer: "We accept major credit/debit cards, secure online transfers, and popular digital wallets, making it easy for individuals and organizations worldwide to invest in their growth."
+                },
+                {
+                  question: "Is there a money-back guarantee?",
+                  answer: "Yes, most of our courses and programs come with a satisfaction guarantee. If you're not fully satisfied within the specified period, contact us for a hassle-free refund."
+                },
+                {
+                  question: "Can I access courses on mobile devices?",
+                  answer: "Absolutely. Our platform is fully mobile-responsive, so you can learn anytime, anywhere on your phone, tablet, or computer, fitting seamlessly into your busy professional life."
+                },
+                {
+                  question: "How long do I have access to the course materials?",
+                  answer: "Once enrolled, you get lifetime access to the course content (including updates), so you can revisit lessons, refresh skills, and continue growing at your own pace."
+                },
+                {
+                  question: "Do you offer group discounts or corporate pricing?",
+                  answer: "Yes, we provide special pricing for teams, companies, and bulk enrollments."
                 }
               ].map((faq, index) => (
                 <motion.div
                   key={index}
-                  className="bg-gray-50 p-6 rounded-xl"
+                  className="bg-gray-50 p-6 rounded-xl cursor-pointer"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
+                  onClick={() => toggleFaq(index)}
                 >
-                  <h3 className="font-semibold text-gray-800 mb-3">
-                    {faq.question}
-                  </h3>
-                  <p className="text-gray-600">
-                    {faq.answer}
-                  </p>
+                  <div className="flex items-center justify-between">
+                    <h3 className="font-semibold text-gray-800">
+                      {faq.question}
+                    </h3>
+                    <motion.div
+                      animate={{ rotate: expandedFaq === index ? 180 : 0 }}
+                      transition={{ duration: 0.3 }}
+                    >
+                      <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </motion.div>
+                  </div>
+                  <motion.div
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ 
+                      height: expandedFaq === index ? 'auto' : 0,
+                      opacity: expandedFaq === index ? 1 : 0
+                    }}
+                    transition={{ duration: 0.3 }}
+                    className="overflow-hidden"
+                  >
+                    <p className="text-gray-600 mt-3 whitespace-pre-line">
+                      {faq.answer}
+                    </p>
+                  </motion.div>
                 </motion.div>
               ))}
             </div>
